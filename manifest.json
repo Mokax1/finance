@@ -1,0 +1,2 @@
+{ "name": "NEWPlan", "short_name": "NEWPlan", "start_url": "./", "scope": "./", "display": "standalone", "lang": "ar", "dir": "rtl", "background_color": "#26282d", "theme_color": "#26282d",
+  "icons": [{ "src": "icon.png", "sizes": "320x320", "type": "image/png" }] }
